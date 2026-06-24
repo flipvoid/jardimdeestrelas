@@ -1,0 +1,172 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* 🌌 FUNDO */
+body{
+    min-height:100vh;
+
+    background:
+    url("jardimdeestrelas.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow-x:hidden;
+}
+
+/* 🌫️ NEBLINA + ATMOSFERA */
+.overlay{
+    position:fixed;
+    inset:0;
+    z-index:0;
+
+    background:
+    linear-gradient(
+        rgba(5, 10, 25, 0.55),
+        rgba(10, 18, 40, 0.65),
+        rgba(5, 8, 20, 0.75)
+    );
+}
+
+/* ✨ brilho suave no céu */
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+
+    background:
+    radial-gradient(
+        circle at top,
+        rgba(120, 150, 255, 0.08),
+        transparent 60%
+    );
+
+    pointer-events:none;
+}
+
+/* 📄 CONTEÚDO */
+main{
+    position:relative;
+    z-index:1;
+
+    width:min(90%,800px);
+
+    padding:50px 0;
+
+    animation:fade 2s ease;
+}
+
+/* 🌙 TÍTULO */
+h1{
+    font-family:'Cinzel', serif;
+
+    text-align:center;
+
+    color:#E3C37A;
+
+    letter-spacing:10px;
+
+    font-size:clamp(2rem,4vw,3.2rem);
+
+    margin-bottom:40px;
+
+    text-shadow:
+    0 0 25px rgba(227, 195, 122, 0.25),
+    0 0 5px rgba(227, 195, 122, 0.15);
+}
+
+/* 🧊 CONTAINER DO POEMA */
+.poema{
+
+    background: rgba(15, 25, 50, 0.28);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    border-radius: 24px;
+
+    border: 1px solid rgba(170, 190, 230, 0.18);
+
+    padding: 50px;
+}
+
+/* ✍️ TEXTO DO POEMA */
+.poema p{
+
+    font-family:'EB Garamond', serif;
+
+    color:#B9C7E6;
+
+    font-size:1.35rem;
+
+    line-height:2;
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    text-shadow:0 0 10px rgba(150, 180, 255, 0.08);
+}
+
+.poema p:last-child{
+    margin-bottom:0;
+}
+
+/* 🌫️ ANIMAÇÃO DE ENTRADA */
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.botao{
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:12px 28px;
+
+    font-family:'Cinzel', serif;
+
+    color:#E3C37A;
+
+    text-decoration:none;
+
+    border:1px solid rgba(227,195,122,0.4);
+
+    border-radius:12px;
+
+    letter-spacing:3px;
+
+    transition:0.3s ease;
+
+    background:rgba(15,25,50,0.15);
+
+    backdrop-filter:blur(10px);
+}
+
+.botao:hover{
+    background:rgba(227,195,122,0.1);
+    box-shadow:0 0 20px rgba(227,195,122,0.2);
+    transform:translateY(-2px);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+

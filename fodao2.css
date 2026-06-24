@@ -1,0 +1,92 @@
+/* =========================
+   🌸 FUNDO
+========================= */
+
+body{
+    min-height:100vh;
+
+    background:
+    url("sanriomymelody.jpg"); /* sua imagem rosa */
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow-x:hidden;
+}
+
+/* 🌷 CAMADA ROSA SUAVE */
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+
+    background: linear-gradient(
+        rgba(255,182,193,0.35),
+        rgba(255,105,180,0.25),
+        rgba(255,192,203,0.35)
+    );
+
+    pointer-events:none;
+}
+
+/* =========================
+   💌 CARTÃO PRINCIPAL
+========================= */
+
+.card{
+    position:relative;
+    z-index:1;
+
+    width:min(90%,800px);
+
+    padding:clamp(20px,5vw,40px);
+
+    border-radius:25px;
+
+    background: rgba(255,255,255,0.25);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border:1px solid rgba(255,182,193,0.4);
+
+    box-shadow:0 0 30px rgba(255,182,193,0.25);
+}
+
+/* =========================
+   ✍️ TEXTO
+========================= */
+
+.card p{
+    font-family:'EB Garamond', serif;
+
+    font-size:1.2rem;
+    line-height:2;
+
+    color:#3a2b33;
+
+    text-align:left;
+}
+
+/* assinatura */
+.card b{
+    color:#b03060;
+}
+
+
+
+@media (max-width:600px){
+
+    .card{
+        padding:20px;
+    }
+
+    .card p{
+        font-size:1.05rem;
+    }
+}
